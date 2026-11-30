@@ -1,0 +1,13 @@
+# Soluciones del profesor
+notebooks/02_soluciones.ipynb
+
+# Spark / Python
+__pycache__/
+.ipynb_checkpoints/
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Salidas generadas (se conserva la carpeta con .gitkeep)
+output/*
+!output/.gitkeep

@@ -1,0 +1,11 @@
+services:
+  spark:
+    build: .
+    image: spark-sql-appl
+    working_dir: /app
+    volumes:
+      - .:/app            # editas en tu máquina, se ejecuta en el contenedor
+    environment:
+      - PYTHONPATH=/app/src
+    ports:
+      - "4040:4040"       # Spark UI (solo mientras haya una sesión activa)
