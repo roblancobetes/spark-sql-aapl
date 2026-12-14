@@ -1,11 +1,17 @@
 from pyspark.sql import functions as F, Window
+from pyspark.sql.functions import col, when
 from comun import ROOT, crear_spark, cargar_aapl, sin_espacios, esperar_ui
 
 spark = crear_spark()
 df = cargar_aapl(spark)
-df.show(5)
 
-# Ejercicio 1 (RDD). Lee data/raw/AAPL.csv con sc.textFile, quita la cabecera y
+df_con_indicador = df.withColumn("Subida",when(col("Close") > col("Open"), 1).otherwise(0))
+
+df_bajadas = cargar_aapl(spark).filter(col("Close")<col("Open"))
+
+print(df_bajadas.count())
+
+# Ejercicio 1 (DF). Lee data/raw/AAPL.csv con sc.textFile, quita la cabecera y
 # encuentra el día de mayor volumen y el de mayor subida (Close/Open).
 # Calcula el volumen medio por año con reduceByKey (no con groupByKey).
 

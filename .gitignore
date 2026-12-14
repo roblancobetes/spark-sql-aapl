@@ -1,5 +1,5 @@
 # Soluciones del profesor
-notebooks/02_soluciones.ipynb
+src/soluciones.py
 
 # Spark / Python
 __pycache__/
