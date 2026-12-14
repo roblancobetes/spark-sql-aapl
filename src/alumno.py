@@ -30,12 +30,10 @@ print(df_bajadas.count())
 
 # Ejercicio 6. Repite el ejercicio 5 con una comisión del 0,1 % por operación.
 
-# Ejercicio 7. Limpia los datos (precios > 0, High coherente) y busca fechas duplicadas.
-
-# Ejercicio 8. Compara los planes (explain) de tres consultas sobre un DataFrame con
+# Ejercicio 7. Compara los planes (explain) de tres consultas sobre un DataFrame con
 # MMA y retorno, con y sin persist(). Mira la pestaña Storage de la Spark UI.
 
-# Ejercicio 9. Guarda los resultados en output/ en Parquet (renombra las columnas
+# Ejercicio 8. Guarda los resultados en output/ en Parquet (renombra las columnas
 # con espacios con sin_espacios).
 
 esperar_ui(spark)
